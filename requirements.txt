@@ -1,0 +1,15 @@
+# Ran on Google Colab, September 2020 (Python 3.6).
+# pdfminer3, pyLDAvis, numpy, pandas, scipy and spacy versions are the ones shown in the
+# notebook's install output. The rest are inferred from that period, not from a lock file.
+pdfminer3==2018.12.3.0
+pyLDAvis==2.1.2
+numpy==1.18.5
+pandas==1.0.5
+scipy==1.4.1
+gensim==3.8.3
+spacy==2.2.4            # then: python -m spacy download en_core_web_sm
+nltk==3.5
+matplotlib==3.2.2
+seaborn==0.10.1
+wordcloud==1.8.1
+jupyter
